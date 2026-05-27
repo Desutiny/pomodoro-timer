@@ -2,3 +2,8 @@ __pycache__/
 *.py[cod]
 *.pyo
 .DS_Store
+build/
+dist/
+*.spec
+.idea/
+pomodoro.db
